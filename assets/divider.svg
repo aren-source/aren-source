@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 12" width="1200" height="12" aria-hidden="true">
+<defs>
+  <linearGradient id="d" x1="0" x2="1200" gradientUnits="userSpaceOnUse" spreadMethod="reflect">
+    <stop offset="0" stop-color="#8b8b93" stop-opacity="0"/>
+    <stop offset="0.3" stop-color="#9fb4ff"/>
+    <stop offset="0.5" stop-color="#c7a6ff"/>
+    <stop offset="0.7" stop-color="#ffc98a"/>
+    <stop offset="1" stop-color="#8b8b93" stop-opacity="0"/>
+  </linearGradient>
+  <linearGradient id="m" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <mask id="mk"><rect width="1200" height="12" fill="url(#m)"/></mask>
+</defs>
+<g mask="url(#mk)"><rect x="0" y="5.5" width="1200" height="1.2" fill="url(#d)" opacity="0.8">
+  <animate attributeName="opacity" values=".45;.9;.45" dur="6s" repeatCount="indefinite"/></rect></g>
+</svg>
